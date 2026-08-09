@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Trendora | Fashion & Toys</title>
+
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+<body>
+
+    <header class="topbar">
+        <a href="#home" class="logo">
+            <span class="logo-mark"><i class="fa-solid fa-bag-shopping"></i></span>
+            <span>Trendora</span>
+        </a>
+
+        <nav class="desktop-nav">
+            <a href="#home">Home</a>
+            <a href="#collections">Collections</a>
+            <a href="#products">Products</a>
+            <a href="#newsletter">Offers</a>
+        </nav>
+
+        <div class="header-actions">
+            <button class="cart-btn" type="button">
+                <i class="fa-solid fa-cart-shopping"></i>
+                <span id="cartCount">0</span>
+            </button>
+            <button class="menu-btn" id="menuBtn" type="button" aria-label="Open menu">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+        </div>
+    </header>
+
+    <div class="mobile-nav" id="mobileNav">
+        <button class="close-btn" id="closeBtn" type="button">
+            <i class="fa-solid fa-xmark"></i>
+        </button>
+        <a href="#home">Home</a>
+        <a href="#collections">Collections</a>
+        <a href="#products">Products</a>
+        <a href="#newsletter">Offers</a>
+    </div>
+
+    <main>
+        <section class="hero" id="home">
+            <div class="hero-text">
+                <span class="eyebrow">FASHION • KIDS • TOYS</span>
+                <h1>Fresh finds for the whole family.</h1>
+                <p>Explore stylish clothing for him, her and kids, plus fun toys — all in one colourful collection.</p>
+                <a class="main-btn" href="#products">Explore Products</a>
+            </div>
+
+            <div class="hero-photo">
+                <img src="./images/hero.jpg" alt="Family fashion collection">
+                <div class="hero-badge">
+                    <strong>NEW</strong>
+                    <span>Weekly Picks</span>
+                </div>
+            </div>
+        </section>
+
+        <section class="collection-section" id="collections">
+            <div class="section-heading">
+                <p>SHOP BY COLLECTION</p>
+                <h2>Something for everyone</h2>
+            </div>
+
+            <div class="collection-grid">
+                <button class="collection-card" data-filter="him" type="button">
+                    <img src="./images/him.jpg" alt="Men's clothing">
+                    <span>For Him</span>
+                </button>
+
+                <button class="collection-card" data-filter="her" type="button">
+                    <img src="./images/her.jpg" alt="Women's clothing">
+                    <span>For Her</span>
+                </button>
+
+                <button class="collection-card" data-filter="kids" type="button">
+                    <img src="./images/kids.jpg" alt="Kids clothing">
+                    <span>Kids</span>
+                </button>
+
+                <button class="collection-card" data-filter="toys" type="button">
+                    <img src="./images/toys.jpg" alt="Kids toys">
+                    <span>Toys</span>
+                </button>
+            </div>
+        </section>
+
+        <section class="product-section" id="products">
+            <div class="product-top">
+                <div>
+                    <p class="small-title">TRENDING NOW</p>
+                    <h2>Featured Products</h2>
+                </div>
+
+                <div class="search-wrap">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                    <input type="text" id="searchInput" placeholder="Search products...">
+                </div>
+            </div>
+
+            <div class="filter-buttons">
+                <button class="filter-btn active" data-filter="all" type="button">All</button>
+                <button class="filter-btn" data-filter="him" type="button">Him</button>
+                <button class="filter-btn" data-filter="her" type="button">Her</button>
+                <button class="filter-btn" data-filter="kids" type="button">Kids</button>
+                <button class="filter-btn" data-filter="toys" type="button">Toys</button>
+            </div>
+
+            <div class="product-grid" id="productGrid">
+                <article class="product-card" data-category="him" data-name="Men Casual T-Shirt">
+                    <div class="image-box">
+                        <img src="./images/him-1.jpg" alt="Men casual t-shirt">
+                        <span class="tag">Him</span>
+                    </div>
+                    <h3>Casual T-Shirt</h3>
+                    <p class="brand">Everyday Style</p>
+                    <div class="price-row">
+                        <span>AED 39</span>
+                        <button class="add-btn" type="button">Add <i class="fa-solid fa-plus"></i></button>
+                    </div>
+                </article>
+
+                <article class="product-card" data-category="him" data-name="Men Chino Pants">
+                    <div class="image-box">
+                        <img src="./images/him-2.jpg" alt="Men chino pants">
+                        <span class="tag">Him</span>
+                    </div>
+                    <h3>Chino Pants</h3>
+                    <p class="brand">Smart Casual</p>
+                    <div class="price-row">
+                        <span>AED 65</span>
+                        <button class="add-btn" type="button">Add <i class="fa-solid fa-plus"></i></button>
+                    </div>
+                </article>
+
+                <article class="product-card" data-category="her" data-name="Women Summer Dress">
+                    <div class="image-box">
+                        <img src="./images/her-1.jpg" alt="Women summer dress">
+                        <span class="tag">Her</span>
+                    </div>
+                    <h3>Summer Dress</h3>
+                    <p class="brand">Weekend Edit</p>
+                    <div class="price-row">
+                        <span>AED 79</span>
+                        <button class="add-btn" type="button">Add <i class="fa-solid fa-plus"></i></button>
+                    </div>
+                </article>
+
+                <article class="product-card" data-category="her" data-name="Women Casual Top">
+                    <div class="image-box">
+                        <img src="./images/her-2.jpg" alt="Women casual top">
+                        <span class="tag">Her</span>
+                    </div>
+                    <h3>Casual Top</h3>
+                    <p class="brand">Soft Essentials</p>
+                    <div class="price-row">
+                        <span>AED 45</span>
+                        <button class="add-btn" type="button">Add <i class="fa-solid fa-plus"></i></button>
+                    </div>
+                </article>
+
+                <article class="product-card" data-category="kids" data-name="Kids Graphic T-Shirt">
+                    <div class="image-box">
+                        <img src="./images/kids-1.jpg" alt="Kids graphic t-shirt">
+                        <span class="tag">Kids</span>
+                    </div>
+                    <h3>Graphic T-Shirt</h3>
+                    <p class="brand">Little Trends</p>
+                    <div class="price-row">
+                        <span>AED 29</span>
+                        <button class="add-btn" type="button">Add <i class="fa-solid fa-plus"></i></button>
+                    </div>
+                </article>
+
+                <article class="product-card" data-category="kids" data-name="Kids Denim Jacket">
+                    <div class="image-box">
+                        <img src="./images/kids-2.jpg" alt="Kids denim jacket">
+                        <span class="tag">Kids</span>
+                    </div>
+                    <h3>Denim Jacket</h3>
+                    <p class="brand">Mini Style</p>
+                    <div class="price-row">
+                        <span>AED 59</span>
+                        <button class="add-btn" type="button">Add <i class="fa-solid fa-plus"></i></button>
+                    </div>
+                </article>
+
+                <article class="product-card" data-category="toys" data-name="Building Block Toy Set">
+                    <div class="image-box">
+                        <img src="./images/toy-1.jpg" alt="Building block toy set">
+                        <span class="tag">Toys</span>
+                    </div>
+                    <h3>Building Block Set</h3>
+                    <p class="brand">Creative Play</p>
+                    <div class="price-row">
+                        <span>AED 49</span>
+                        <button class="add-btn" type="button">Add <i class="fa-solid fa-plus"></i></button>
+                    </div>
+                </article>
+
+                <article class="product-card" data-category="toys" data-name="Remote Control Car">
+                    <div class="image-box">
+                        <img src="./images/toy-2.jpg" alt="Remote control toy car">
+                        <span class="tag">Toys</span>
+                    </div>
+                    <h3>Remote Control Car</h3>
+                    <p class="brand">Action Play</p>
+                    <div class="price-row">
+                        <span>AED 69</span>
+                        <button class="add-btn" type="button">Add <i class="fa-solid fa-plus"></i></button>
+                    </div>
+                </article>
+            </div>
+
+            <p class="no-result" id="noResult">No matching products found.</p>
+        </section>
+
+        <section class="promo-section">
+            <div>
+                <span>STYLE FOR LESS</span>
+                <h2>Mix it. Match it. Make it yours.</h2>
+                <p>New fashion and playtime picks for every age.</p>
+            </div>
+            <a href="#collections">Shop Collections</a>
+        </section>
+
+        <section class="newsletter" id="newsletter">
+            <i class="fa-regular fa-envelope"></i>
+            <h2>Get fresh offers in your inbox</h2>
+            <p>Subscribe for new arrivals, collection updates and special deals.</p>
+            <div class="subscribe-box">
+                <input type="email" id="emailInput" placeholder="Enter your email address">
+                <button id="subscribeBtn" type="button">Subscribe</button>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <a href="#home" class="footer-logo">Trendora</a>
+        <p>Fashion for Him, Her, Kids & Toys.</p>
+        <div class="socials">
+            <i class="fa-brands fa-instagram"></i>
+            <i class="fa-brands fa-facebook-f"></i>
+            <i class="fa-brands fa-pinterest-p"></i>
+        </div>
+        <small>© 2026 Trendora. Student project.</small>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
